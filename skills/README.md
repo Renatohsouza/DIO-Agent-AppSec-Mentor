@@ -1,23 +1,39 @@
-# Skills do DIO Agent
+# Skills do DIO Agent — AppSec Mentor
 
 ## O que é uma skill
 
-Uma **skill** é um guia passo a passo que ensina o agente a executar uma tarefa específica bem feita. Em vez de deixar o agente improvisar, a skill dá um processo claro a seguir.
+Uma **skill** é um guia passo a passo que ensina o agente a executar uma tarefa específica. Ela define o processo, os critérios e os cuidados que o agente deve seguir.
 
-Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent usar a skill é o registro dela no `AGENTS.md`.
+Cada skill fica em uma pasta dentro de `skills/`, com um arquivo `SKILL.md`. O registro na tabela da seção **Skills** do `AGENTS.md` informa ao agente quando utilizar cada habilidade.
 
-## Como o agente usa as skills
+## Como o agente utiliza as skills
 
-O estudante não precisa "chamar" a skill. Basta conversar de forma natural. O agente identifica a necessidade e aplica a skill certa por trás dos panos.
+O estudante não precisa chamar uma skill diretamente. Basta conversar naturalmente. O agente identifica a necessidade e aplica a habilidade correspondente.
 
-Por exemplo, se o estudante diz "não sei por onde começar", o agente usa a skill de plano de estudos.
+Por exemplo, quando o estudante diz que não sabe por onde começar, o agente pode utilizar a skill `study-plan`.
 
-A lista oficial de skills, com quando usar cada uma, fica na seção **Skills** do [`AGENTS.md`](../AGENTS.md).
+Quando a conversa envolve segurança de aplicações, código ou infraestrutura, o agente deve utilizar obrigatoriamente a skill `vulnerability-analysis`.
+
+## Skills disponíveis
+
+| Skill | Finalidade |
+|---|---|
+| `study-plan` | Organizar planos de estudos. |
+| `unblock-challenge` | Conduzir desafios com dicas graduais. |
+| `explain-concept` | Explicar conceitos de tecnologia. |
+| `web-search` | Pesquisar informações atuais e verificáveis. |
+| `portfolio-review` | Revisar portfólios e repositórios. |
+| `ai-builder-path` | Orientar a escolha de trilhas AI Builder. |
+| `vulnerability-analysis` | Conduzir análises defensivas de vulnerabilidades, avaliação de riscos, correções e validações. |
+
+A descrição detalhada de cada habilidade está em seu respectivo arquivo `SKILL.md`.
 
 ## Como criar uma nova skill
 
-1. Crie uma pasta dentro de `skills/` com um nome curto em inglês (ex.: `study-plan`).
-2. Adicione um arquivo `SKILL.md` com o cabeçalho (`name`, igual ao nome da pasta, e `description`, que diz quando usar a skill) e o processo passo a passo. Use as skills existentes como modelo.
-3. Registre a skill em dois lugares: na tabela da seção **Skills** do `AGENTS.md`, para o agente saber quando usá-la, e na tabela de skills do `README.md`, para o estudante saber que ela existe.
+1. Crie uma pasta dentro de `skills/` com um nome curto em inglês, como `study-plan`.
+2. Adicione um arquivo `SKILL.md` com os campos `name` e `description` no cabeçalho YAML.
+3. Defina um processo claro, com etapas, critérios e limites operacionais.
+4. Registre a nova skill na tabela da seção **Skills** do `AGENTS.md`.
+5. Atualize também esta documentação.
 
-Mantenha a skill curta e direta. Ela é lida pelo agente a cada uso, então cada linha a mais custa tokens.
+Mantenha a skill objetiva. Ela é um roteiro de trabalho, não uma coleção de respostas prontas.
